@@ -570,6 +570,17 @@
             <numerusform>%1: %n unlesbare Kürzel übersprungen</numerusform>
         </translation>
     </message>
+    <message numerus="yes">
+        <source>KDE: skipped %n unreadable shortcut(s)</source>
+        <translation type="unfinished">
+            <numerusform></numerusform>
+            <numerusform></numerusform>
+        </translation>
+    </message>
+    <message>
+        <source>KDE shortcut service not reachable, read %1 instead (may be out of date)</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>SourceMango</name>
